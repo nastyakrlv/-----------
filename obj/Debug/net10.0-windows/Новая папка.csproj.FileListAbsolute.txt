@@ -1,0 +1,14 @@
+/Users/nastya/Новая папка/bin/Debug/net10.0-windows/Новая папка
+/Users/nastya/Новая папка/bin/Debug/net10.0-windows/Новая папка.deps.json
+/Users/nastya/Новая папка/bin/Debug/net10.0-windows/Новая папка.runtimeconfig.json
+/Users/nastya/Новая папка/bin/Debug/net10.0-windows/Новая папка.dll
+/Users/nastya/Новая папка/bin/Debug/net10.0-windows/Новая папка.pdb
+/Users/nastya/Новая папка/obj/Debug/net10.0-windows/Новая папка.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nastya/Новая папка/obj/Debug/net10.0-windows/Новая папка.AssemblyInfoInputs.cache
+/Users/nastya/Новая папка/obj/Debug/net10.0-windows/Новая папка.AssemblyInfo.cs
+/Users/nastya/Новая папка/obj/Debug/net10.0-windows/Новая папка.csproj.CoreCompileInputs.cache
+/Users/nastya/Новая папка/obj/Debug/net10.0-windows/Новая папка.dll
+/Users/nastya/Новая папка/obj/Debug/net10.0-windows/refint/Новая папка.dll
+/Users/nastya/Новая папка/obj/Debug/net10.0-windows/Новая папка.pdb
+/Users/nastya/Новая папка/obj/Debug/net10.0-windows/Новая папка.genruntimeconfig.cache
+/Users/nastya/Новая папка/obj/Debug/net10.0-windows/ref/Новая папка.dll

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ee3CVI2LljY=",
+  "success": true,
+  "projectFilePath": "/Users/nastya/Новая папка/Новая папка.csproj",
+  "expectedPackageFiles": [
+    "/Users/nastya/.nuget/packages/microsoft.windowsdesktop.app.ref/10.0.2/microsoft.windowsdesktop.app.ref.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
